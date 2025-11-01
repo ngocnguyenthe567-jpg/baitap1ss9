@@ -1,0 +1,569 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppin', sans-serif;   
+    background-color: rgb(15, 15, 15);
+}
+
+/* từ đây là phần menu mở đầu */
+header {
+    width: 100%;
+    height: 100%;
+}
+
+.head{
+    display: flex;
+    width: 100px
+    align-items: center;
+    justify-content: :right;
+    color: white;
+    margin: 20px;
+}
+
+.logo{
+  font-size: large;
+
+
+
+}
+
+.nav-site {
+    width: 1000px;
+}
+
+.nav-site .nav-site-item {
+  list-style: none;
+    color: white;
+  display: flex;           
+  flex-direction: row;       
+  align-items: center;     
+  justify-content: space-between;   
+  gap: 10px;                  
+  padding: 0 0 0 20px;
+  margin: 0;
+}
+
+.nav-site .nav-site-item li {
+  list-style: none;
+    color: white;
+}
+
+.nav-site .nav-site-item li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+
+.nav-site .nav-site-item li a{
+     text-decoration: none;
+     display: flex;
+     width: 700px;
+     height: px;
+     color: white;
+     gap: 20px;
+     justify-content: left;
+}
+
+
+.join button{      
+     text-decoration: none;
+     width: 200px;
+     height: 40px;
+     border: 1px solid white;
+     border-radius: 5px;
+    list-style: none;
+    align-items: center;
+    text-align: center;
+    line-height: 40px;
+    justify-content: center;
+     color: white;
+
+}
+/* Từ đây là phần tilte chính */
+.big-title {
+    display: flex;
+    margin: 200px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    margin-bottom: 30px;
+     color: white;
+}
+
+.big-title .title {
+      width: 913px;
+    height: 335px;
+}
+
+.big-title .title h1 {
+        margin-bottom: 20px;
+}
+
+.big-title .title h1 span {
+        color: blue;
+}
+
+.big-title .title h4 {
+    margin-bottom: 20px;
+}
+/* từ đây là phần button */
+.big-title .title button {
+    width: 200px;
+    height: 50px;
+    border-radius: 10px;
+    color: white        ;
+}
+
+.big-title .title .b1{
+    background-color: rgb(58, 58, 220);
+}
+
+.big-title .title .b2{
+    background-color: black;
+    border: 1px solid white;
+}
+
+.big-title .title .b1:hover{
+    background-color: greenyellow;
+    color: black;
+    cursor: pointer;
+}
+
+.big-title .title .b2:hover{
+    background-color: greenyellow;
+    color: black;
+    cursor: pointer;
+}
+
+/* Đây là phần img main */
+
+.img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.img img{
+   width: 100%;
+   margin-left: 20%;
+   margin-right: 20%;
+   margin-bottom: 10%;
+    border: 1px solid rgb(237, 231, 231);
+    border-radius: 10px;
+    height: 514px;
+    box-shadow: 10px white;
+}
+
+/* Đây là phần text main */
+
+.main-title {
+    color: white;
+    text-align: center;
+    padding: 50px;
+    margin: 50px;
+}
+
+.main-title h3 {
+   font-family: fantasy;
+   font-size: x-large   ;
+   padding-bottom: 20px;
+}
+ /* Đây là phần flex box có text */
+
+ .main-flex {
+    display: flex;
+    flex-wrap:wrap ;
+    width: 100%;
+    color: white;
+    justify-content: space-evenly;
+ }
+
+ .main-flex .flex-box{
+    width: 30%;
+    height: 200px;
+    text-align: center;
+    gap: 20px;
+  justify-content: space-evenly    ;
+  border-radius: 10px;
+ margin-bottom:  50px;
+ }
+
+ .flex-box:nth-child(1){
+    background-color: orange;
+
+ }
+ .flex-box:nth-child(2){
+     background-color: purple;
+ }
+ .flex-box:nth-child(3){
+     background-color: rgb(70, 70, 245);
+ }
+
+ .flex-box-big img{
+    width: 100%;
+    height:600px;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+  justify-content: center;
+  border-radius: 10px;
+ }
+
+ 
+ .flex-box-big p{
+    font-family: fantasy;
+    width: 200px;
+    text-align: center;
+    position: relative;
+    bottom: 350px;
+    right: -200px;
+ }
+
+ /* Đây là phần title tác giả */
+
+.title-img h3{
+    display: flex;
+    font-size: x-large;
+    color: white;
+    padding: 20px;
+ }
+
+.title-img p{
+    display: flex;
+    color: white;
+    padding:10px 0px 30px ;
+
+ }
+
+ /* Đây là phần ảnh tác giả */
+ .flex-img{
+    display: flex;
+    color: white;
+    width: 1200;
+    flex-wrap: wrap;
+
+ }
+
+ .flex-img .flex-img-item img{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+    width: 325px;
+    height: 70%;
+    justify-content: space-between;
+ }
+
+ .flex-img .flex-img-item p{
+    color: white;
+    background-color: rgba(0,0,0,0.5);
+    position: relative;
+    top: -55px;
+    left: 20px;
+ }
+
+ .flex-img .flex-img-item p:hover{
+    color: yellowgreen;
+    transition-duration: 0.5s;
+    cursor: pointer;
+ }
+
+ /* Đây là phần comment title*/
+.comment-user {
+    gap: 20px;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    margin: 20px;
+  
+}
+
+.title-comment h3:nth-child(1){
+    margin: 20px;
+    font-size: x-large;
+
+}
+
+/* đây là title */
+.comment-item p{
+     background-color: rgb(40, 39, 39);
+    text-align: left;
+    align-items: center;
+
+}
+/* đây là flex box comment */
+.flex-comment{
+    display: flex;
+        flex-wrap: wrap;
+            justify-content: space-between;
+    
+}
+.comment-item {
+    background-color: rgb(40, 39, 39);
+    display: flex;
+    justify-content: space-between;
+    width: 30%;
+    height: 200px;
+    padding: 20px;
+    margin: 20px;
+    text-align: left;
+    align-items: center;
+    border:1px solid grey;
+    border-radius: 10px;
+}
+
+/* đây là phần ảnh cuối comment */
+
+.comment-img img{
+    display: flex;
+    justify-self: right;
+    width: 50%;
+    height: 100%;
+    margin: 100px;
+    border-radius: 20%;
+}
+
+.comment-img h3{
+    font-size: xx-large;
+    display: inline;
+    font-style: oblique;
+   text-align: center;
+   position: relative;
+   bottom: 700px;
+   left: -400px;
+}
+
+.comment-img p{
+      display: inline;
+    font-style: oblique;
+   text-align: center;
+   position: relative;
+   bottom: 640px;
+   left: -600px;
+
+}
+
+.comment-img h3:hover{
+    transform: scale(2.5) rotate(3deg);
+    transition: 0.5s;
+    color: greenyellow;
+
+}
+
+.comment-img img:hover{
+    border-radius: 50%;
+    transition: 2s;
+}
+/* Đây là phần invite */
+
+.invite {
+    display: flex;
+    padding: 0px;
+    margin: 0px;
+width: 100%;
+height: 300px;
+    gap: 20px;
+    color: white;
+      background-color:rgb(15, 93, 202) ;
+    justify-content: center;
+}
+.invite:hover{
+    border-radius: 30%;
+transition: 7s;}
+
+.flex-invite h3{
+    display: flex;
+    margin: 10px;
+      background-color:rgb(15, 93, 202) ;
+    font-size: xx-large;
+    align-items: center;
+    flex-wrap: wrap;
+   justify-content: center;
+    margin: 10px;
+}
+
+.flex-invite p{
+    display: flex;
+    background-color:rgb(15, 93, 202) ;
+      text-align: center;
+    align-items: center;
+    justify-self: center;
+      margin: 20px;
+}
+
+.flex-invite {
+      background-color:rgb(15, 93, 202) ;
+}
+
+.flex-invite button{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    position: relative;
+    left: 125px;
+    width: 200px;
+    color: white;
+    height: 40px;
+    margin: 30px;
+    border: 1px solid rgb(101, 111, 188);
+    background-color:rgba(2, 4, 6, 0.711) ;
+} 
+
+.flex-invite button:hover{
+    background-color: rgb(46, 181, 39);
+    transition-duration: 0.3s;
+    cursor: pointer;
+    border-radius: 20%;
+}
+
+
+.end-footer {
+    height: 200px;
+  background-color: black;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 20px;
+
+}
+.end-item a {
+    text-decoration: none;
+    color: white;
+}
+
+@media (max-width: 767px) {
+  /* Menu */
+  .head {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .nav-site .nav-site-item {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .join button {
+    width: 150px;
+    font-size: 14px;
+  }
+
+  /* Tiêu đề lớn */
+  .big-title {
+    margin: 50px 10px;
+  }
+
+  .big-title .title {
+    width: 100%;
+  }
+
+  .big-title .title h1 {
+    font-size: 22px;
+  }
+
+  /* Ảnh chính */
+  .img img {
+    width: 90%;
+    margin: 20px auto;
+    height: auto;
+  }
+
+  /* Các box trong main */
+  .main-flex {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .main-flex .flex-box {
+    width: 80%;
+    height: auto;
+    margin-bottom: 20px;
+  }
+
+  /* Bình luận */
+  .flex-comment {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .comment-item {
+    width: 90%;
+    height: auto;
+  }
+
+  /* Ảnh cuối comment */
+  .comment-img img {
+    width: 80%;
+    margin: 40px auto;
+  }
+
+  .comment-img h3,
+  .comment-img p {
+    position: static;
+    text-align: center;
+    display: block;
+  }
+
+  /* Phần invite */
+  .invite {
+    flex-direction: column;
+    height: auto;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .flex-invite button {
+    left: 0;
+    margin: 10px auto;
+  }
+
+  /* Footer */
+  .end-footer {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .head {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .big-title {
+    margin: 100px 20px;
+  }
+
+  .main-flex .flex-box {
+    width: 45%;
+  }
+
+  .flex-comment {
+    justify-content: center;
+  }
+
+  .comment-item {
+    width: 45%;
+    height: auto;
+  }
+
+  .invite {
+    flex-direction: column;
+    height: auto;
+    text-align: center;
+  }
+
+  .flex-invite button {
+    left: 0;
+    margin: 10px auto;
+  }
+}
